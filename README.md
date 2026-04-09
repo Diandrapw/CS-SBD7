@@ -1,0 +1,43 @@
+# TypeNet
+
+TypeNet is a modern, web-based typing test application designed to help users measure and improve their typing speed and accuracy. It offers a gamified experience with real-time performance tracking and a sleek, user-friendly interface.
+
+## Project Architecture
+
+This application follows a standard full-stack architecture separated into two main directories:
+
+- **`TypeNet-client`**: The front-end application. It is built using **React** and **Vite** for fast, optimized performance, and styled with **Tailwind CSS** to provide a responsive, modern design (including dark mode support).
+- **`TypeNet-server`**: The back-end API. Built with **Node.js** and **Express.js**, it handles data management, user authentication, and interacts with a **MongoDB** database to securely store user profiles and typing scores.
+
+## Key Features
+
+- **Dynamic Typing Tests**: Take quick typing tests to measure your Words Per Minute (WPM) and accuracy.
+- **User Authentication**: Create an account and log in securely to track your progress over time.
+- **Score Tracking & Leaderboards**: Save your past results and compete on the global leaderboard.
+- **Responsive Modern UI**: A sleek, minimal design with dark-mode integration.
+- **Bilingual Support**: Seamlessly switch between English and Indonesian interfaces.
+
+## Getting Started
+
+To run this project locally, you will need to start up both the server and the client development environments.
+
+### Prerequisites
+Make sure you have the following installed:
+- [Node.js](https://nodejs.org/)
+- MongoDB (running locally or a Cloud Atlas URI)
+
+### 1. Running the Server
+The backend handles API requests and database connections.
+```bash
+cd TypeNet-server
+npm install
+node index.js
+```
+
+### 2. Running the Client
+The frontend interface where users take the typing test.
+```bash
+cd TypeNet-client
+npm install
+npm run dev
+```
